@@ -1,62 +1,62 @@
 
 // // Task 1
-// function addNumbers(a, b) {
-//   return a + b;
-// }
+function addNumbers(a, b) {
+  return a + b;
+}
 
-// const result = addNumbers(5, 7)
-// console.log(result);
+const result = addNumbers(5, 7)
+console.log(result);
 
 // // Task 2
-// function calculateArea(width, height) {
-//   return width * height;
-// }
+function calculateArea(width, height) {
+  return width * height;
+}
 
-// const rectangleWidth = 5;
-// const rectangleHeight = 10;
-// const area = calculateArea(rectangleWidth, rectangleHeight);
-// console.log(`The area of the rectangle is: ${area}`);
+const rectangleWidth = 5;
+const rectangleHeight = 10;
+const area = calculateArea(rectangleWidth, rectangleHeight);
+console.log(`The area of the rectangle is: ${area}`);
 
 // // Task 3
-// function greet(name) {
-//   console.log(`Hello, ${name}!`);
-// }
+function greet(name) {
+  console.log(`Hello, ${name}!`);
+}
 
-// greet('Alice');
+greet('Alice');
 
 
 // Task 4
-// const numbers = [1, 2, 3, 4, 5];
+const numbers = [1, 2, 3, 4, 5];
 
-// function doubleArray(arr) {
-//   for (let i = 0; i < arr.length; i++) {
-//     arr[i] *= 2;
-//   }
-// }
+function doubleArray(arr) {
+  for (let i = 0; i < arr.length; i++) {
+    arr[i] *= 2;
+  }
+}
 
-// doubleArray(numbers);
-// console.log(numbers);
+doubleArray(numbers);
+console.log(numbers);
 
 
 // // Task 5
 
-// function sumNumbers(a, b) {
-//     return a + b;
-//   }
+function sumNumbers(a, b) {
+    return a + b;
+  }
   
-//   const num1 = 5;
-//   const num2 = 2;
-//   const result = sumNumbers(num1, num2);
-//   console.log(result);
+  const num1 = 5;
+  const num2 = 2;
+  const result = sumNumbers(num1, num2);
+  console.log(result);
 
 // // Task 6
 
-// function multiply(a, b) {
-//     return a * b;
-//   }
+function multiply(a, b) {
+    return a * b;
+  }
   
-//   const result = multiply(5, 2);
-//   console.log(result);
+  const result = multiply(5, 2);
+  console.log(result);
 
 // //  Task 7
 const students = [
